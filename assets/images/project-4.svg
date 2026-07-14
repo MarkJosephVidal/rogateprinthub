@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Metro Fitness Club project">
+  <defs>
+    <linearGradient id="g4" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#240046"/>
+      <stop offset="100%" stop-color="#5a189a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g4)"/>
+  <rect x="60" y="100" width="200" height="400" rx="8" fill="#9d4edd" opacity="0.3"/>
+  <rect x="300" y="160" width="440" height="12" fill="#e0aaff"/>
+  <rect x="300" y="200" width="320" height="12" fill="#c77dff" opacity="0.7"/>
+  <rect x="300" y="240" width="380" height="12" fill="#c77dff" opacity="0.5"/>
+  <text x="60" y="540" fill="#f3e8ff" font-family="sans-serif" font-size="38" font-weight="700">Metro Fitness</text>
+  <text x="60" y="575" fill="#e0aaff" font-family="sans-serif" font-size="18">Large Format</text>
+</svg>

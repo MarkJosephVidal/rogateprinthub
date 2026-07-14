@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Bloom Botanicals project">
+  <defs>
+    <linearGradient id="g3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1b4332"/>
+      <stop offset="100%" stop-color="#2d6a4f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g3)"/>
+  <ellipse cx="400" cy="260" rx="180" ry="220" fill="#52b788" opacity="0.35"/>
+  <circle cx="320" cy="200" r="40" fill="#95d5b2" opacity="0.5"/>
+  <circle cx="480" cy="240" r="55" fill="#b7e4c7" opacity="0.4"/>
+  <text x="80" y="500" fill="#d8f3dc" font-family="Georgia, serif" font-size="40" font-weight="700">Bloom Botanicals</text>
+  <text x="80" y="540" fill="#95d5b2" font-family="sans-serif" font-size="18">Packaging</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Artisan Coffee Co. project">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3d2314"/>
+      <stop offset="100%" stop-color="#8b5a2b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g1)"/>
+  <circle cx="620" cy="120" r="80" fill="#d4a574" opacity="0.4"/>
+  <rect x="80" y="180" width="280" height="280" rx="24" fill="#1a1008" opacity="0.5"/>
+  <text x="80" y="520" fill="#f5e6d3" font-family="Georgia, serif" font-size="42" font-weight="700">Artisan Coffee</text>
+  <text x="80" y="555" fill="#d4a574" font-family="sans-serif" font-size="18">Brand Identity</text>
+</svg>
